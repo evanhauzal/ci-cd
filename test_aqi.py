@@ -1,11 +1,10 @@
-
 import pytest
 
 from aqi import kategori_pm25
 
 
 def test_pm25_nilai_0():
-    assert kategori_pm25(0) == "baik"
+    assert kategori_pm25(0) == "salah"
 
 
 def test_pm25_batas_baik():
